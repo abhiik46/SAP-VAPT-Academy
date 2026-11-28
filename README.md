@@ -1,6 +1,6 @@
 # SAP VAPT Academy
 
-**From zero SAP knowledge to supervised enterprise SAP security assessment.**
+**SAP VAPT (Vulnerability Assessment and Penetration Testing): from zero SAP knowledge to supervised enterprise SAP security assessment.**
 
 An independent, community-oriented educational project, not affiliated with SAP or OWASP. Study at your own pace; suggested schedule: two hours per day, six days per week.
 
@@ -9,13 +9,21 @@ An independent, community-oriented educational project, not affiliated with SAP 
 | Level | Material |
 |---|---|
 | Beginner | [Lesson index — twelve introductory lessons](lessons/README.md) · [Glossary](GLOSSARY.md) |
+| Courses and training | [Free-first learning path, Udemy, SANS, OWASP](learning/README.md) · [Official SAP courses](learning/sap-official.md) |
 | Study plan | [36-week roadmap](ROADMAP.md) · [Resource directory](RESOURCES.md) |
 | Reference | [Transaction codes](reference/transaction-codes.md) · [Tools](reference/tools.md) |
 | Foundation assessment | [Fictional manufacturer capstone](assessments/foundation-capstone.md) · [Security controls capstone](assessments/security-controls-capstone.md) |
-| Practical training | [Laboratory tracks](labs/README.md) |
-| Professional assessment | [Methodology](methodology/assessment.md) · [Component checklists](checklists/README.md) |
-| Research | [Threat intelligence](threat-intelligence/README.md) · [Case studies](threat-intelligence/case-studies.md) · [Watchlist](threat-intelligence/watchlist.csv) |
+| Practical training | [Laboratory tracks](labs/README.md) · [Runnable authorization lab](labs/01-authorization-model/README.md) |
+| Professional assessment | [Methodology](methodology/assessment.md) · [Component checklists](checklists/README.md) · [Standards crosswalk](methodology/standards-crosswalk.md) · [Engagement workbook](methodology/engagement-workbook.md) |
+| Research | [Threat intelligence](threat-intelligence/README.md) · [Case studies](threat-intelligence/case-studies.md) · [Watchlist](threat-intelligence/watchlist.csv) · [Historical timeline](threat-intelligence/historical-timeline.md) · [Industry research](learning/industry-research.md) |
 | Templates | [Finding](templates/finding.md) · [Test matrix](templates/test-matrix.csv) · [Case study](templates/case-study.md) · [Patch worksheet](templates/patch-assessment.csv) |
+
+## Which learning track should I follow?
+
+- New to SAP: begin with official ERP and ABAP Platform fundamentals, then one optional Udemy Basis course.
+- Existing SAP administrator: focus on security, role evidence, OWASP methodology and component assessments.
+- Existing penetration tester: learn Basis, ABAP, authorization and business processes before specialist research.
+- Professional readiness: use the [competency matrix](learning/competency-matrix.md) and seek supervised practice on a genuine SAP sandbox.
 
 ## Foundation and security lessons
 
@@ -44,9 +52,9 @@ flowchart LR
  E --> F[Threat research and capstone]
 ```
 
-## Project status: v0.3
+## Project status: v0.4
 
-Twelve introductory lessons are published. The 36-week syllabus is a planned curriculum, not a finished course. Later modules, live SAP laboratory validation and external technical review are pending. Checklists are control objectives, not universal vendor requirements. Only test systems you own or are explicitly authorised to assess; follow product terms and provider approval requirements. No SAP binaries, credentials, live targets or weaponized payloads are included.
+Twelve introductory lessons are published, with curated external course pathways, industry studies and a locally tested synthetic authorization lab (11 tests). The 36-week syllabus is a planned curriculum, not a finished course. Later modules, genuine SAP laboratory validation and external technical review are pending. Paid courses are linked, not reproduced or independently completed. Checklists are control objectives, not universal vendor requirements. Only test systems you own or are explicitly authorised to assess; follow product terms and provider approval requirements. No SAP binaries, credentials, live targets or weaponized payloads are included.
 
 ## Contribute
 
