@@ -1,0 +1,4 @@
+id,component,control,expected,observed,evidence,status
+T01,Fiori/API,Reader cannot edit,Denied,,,Not run
+T02,RFC,Destinations approved,Inventory matches approved list,,,Not run
+T03,ABAP,Applicable notes installed,Verified version evidence,,,Not run
