@@ -1,0 +1,2 @@
+asset_id,environment,component,release,support_package,cve,sap_note,applicability,evidence,exploitation_status,business_impact,owner,target_date,retest,status
+DEMO-01,QAS,Unknown,Unknown,Unknown,,,,Not yet collected,Unknown,Unknown,,,,,Not assessed
