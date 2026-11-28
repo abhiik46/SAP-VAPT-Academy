@@ -12,3 +12,6 @@ Topics: sap, sap-security, sap-vapt, penetration-testing, cybersecurity, abap, s
 Enable Discussions in repository Settings > General > Features if desired. Set up a private vulnerability reporting route; do not ask contributors to post sensitive findings in public issues. Protect main and require review when maintainers are available. Do not enable required checks before they exist.
 
 These settings are proposed, not verified as enabled. A manual [KEV catalog review helper](tools/README.md) is available; a weekly read-only KEV workflow has been configured; execution is not verified. It produces review artifacts only and does not automatically alter the curated watchlist. SAP Patch Day remains a manual review. A read-only CI workflow for local educational tests has been added; verify Actions results before reporting CI success.
+
+## Stable v1.0 gate
+Use [REVIEW.md](REVIEW.md) and the technical-review issue form. Do not claim peer review, genuine runtime execution or Pages deployment until evidence exists. See [website setup](WEBSITE.md).
