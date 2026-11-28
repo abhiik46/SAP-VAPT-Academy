@@ -1,0 +1,30 @@
+name: SAP KEV review queue
+on:
+  schedule:
+    - cron: '17 6 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: sap-kev-review
+  cancel-in-progress: true
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download public CISA catalog
+        run: curl --fail --silent --show-error --location --retry 2 --max-time 60 https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json -o kev.json
+      - name: Generate SAP review CSV
+        run: |
+          mkdir -p output
+          python3 tools/sap_kev.py kev.json > output/sap-kev.csv
+          date -u +%Y-%m-%dT%H:%M:%SZ > output/retrieved-at.txt
+          printf '%s\n' 'Source: CISA public KEV JSON; review only, not proof of asset applicability.' > output/source.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sap-kev-review
+          path: output/
+          retention-days: 30
+          if-no-files-found: error
