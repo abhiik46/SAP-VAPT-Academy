@@ -1,0 +1,37 @@
+name: Technical peer review
+description: Review SAP security content or a laboratory
+title: "[Review] "
+body:
+  - type: input
+    id: domain
+    attributes:
+      label: SAP domain and files reviewed
+    validations:
+      required: true
+  - type: input
+    id: commit
+    attributes:
+      label: Exact commit SHA and review date
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Versioned sources, environment and findings
+      description: Do not include private evidence, credentials or live targets.
+    validations:
+      required: true
+  - type: dropdown
+    id: decision
+    attributes:
+      label: Review decision
+      options:
+        - Accept
+        - Accept with changes
+        - Revise
+    validations:
+      required: true
+  - type: textarea
+    id: limitations
+    attributes:
+      label: Limitations and conflicts of interest
