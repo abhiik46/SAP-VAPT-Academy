@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.5 — 2026-11-28
+- Added lessons 13–24, covering scoping, asset inventory, configuration review, web/API security, ABAP code review, HANA, AS Java, SAP edge, BTP, Cloud Connector and CAP.
+- Added technical capstone, incident-response guide, 30 interview questions and asset/retest templates.
+- Added a manual KEV review utility and five locally passing fixture tests; CI workflow added but run status not yet verified.
+- Updated learning navigation. Genuine SAP testing and external review remain pending.
+
 ## v0.4 — 2026-11-28
 - Added structured SAP Learning, Udemy, SANS, OWASP and specialist course directory.
 - Added industry research library, historical timeline, professional competency matrix and standards crosswalk.
