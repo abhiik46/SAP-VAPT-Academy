@@ -1,0 +1,4 @@
+cve,component,exploitation_status,last_reviewed,source,action
+CVE-2025-31324,NetWeaver AS Java,Reported active,2026-11-28,https://reliaquest.com/blog/threat-spotlight-reliaquest-uncovers-vulnerability-behind-sap-netweaver-compromise/,Check applicability and incident evidence
+CVE-2025-42884,NetWeaver Enterprise Portal,Reported active; KEV reported,2026-11-28,https://onapsis.com/blog/cve-2025-42884-sap-netweaver-jndi-injection-rce/,Verify KEV and SAP note
+CVE-2026-58240,Message Server,No observed exploitation as of source advisory,2026-11-28,https://onapsis.com/blog/s4get-cve-2026-58240-sap-message-server-threat-advisory/,Check current status and patch
