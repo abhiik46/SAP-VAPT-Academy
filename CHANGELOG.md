@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.4 — 2026-11-28
+- Added structured SAP Learning, Udemy, SANS, OWASP and specialist course directory.
+- Added industry research library, historical timeline, professional competency matrix and standards crosswalk.
+- Added engagement workbook and locally executed synthetic authorization lab (11 passing tests).
+- Updated navigation. Full paid courses were not accessed; genuine SAP labs and remaining advanced lessons are pending.
+
 ## v0.3 — 2026-11-28
 - Published lessons 7–12 on identity, authorization, SoD, hardening, RFC and vulnerability management.
 - Added security controls capstone, transaction and tool references, patch assessment worksheet and maintainer guide.
