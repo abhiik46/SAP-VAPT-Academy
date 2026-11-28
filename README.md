@@ -1,32 +1,47 @@
 # SAP VAPT Academy
 
-Learn the basics of SAP and progress towards supervised enterprise SAP security assessment. An independent, community-oriented learning project; not affiliated with SAP or OWASP.
+**From zero SAP knowledge to supervised enterprise SAP security assessment.**
 
-## Start here
+An independent, community-oriented educational project, not affiliated with SAP or OWASP. Study at your own pace; suggested schedule: two hours per day, six days per week.
 
-| Section | What you will learn |
+## Start learning
+
+| Level | Material |
 |---|---|
-| [36-week roadmap](ROADMAP.md) | Beginner-to-professional curriculum, 2 hours/day |
-| [Lesson 1: ERP and architecture](lessons/01-erp-and-architecture.md) | SAP concepts, diagrams, exercises and assessment |
-| [Resource directory](RESOURCES.md) | Official courses, research and community resources |
-| [Practical labs](labs/README.md) | Local application exercises and authorised SAP sandboxes |
-| [VAPT methodology](methodology/assessment.md) | Scope, security assessment, reporting and retesting |
-| [Threat intelligence](threat-intelligence/README.md) | SAP advisories and exploitation tracking |
-| [Attack case studies](threat-intelligence/case-studies.md) | Documented vulnerabilities and defensive lessons |
-| [CVE watchlist](threat-intelligence/watchlist.csv) | Starter intelligence tracker |
-| [Finding template](templates/finding.md) | Professional vulnerability documentation |
-| [Test matrix](templates/test-matrix.csv) | Assessment evidence and control tracking |
+| Beginner | [Lesson index — six introductory lessons](lessons/README.md) · [Glossary](GLOSSARY.md) |
+| Study plan | [36-week roadmap](ROADMAP.md) · [Resource directory](RESOURCES.md) |
+| Foundation assessment | [Fictional manufacturer capstone](assessments/foundation-capstone.md) |
+| Practical training | [Laboratory tracks](labs/README.md) |
+| Professional assessment | [Methodology](methodology/assessment.md) · [Component checklists](checklists/README.md) |
+| Research | [Threat intelligence](threat-intelligence/README.md) · [Case studies](threat-intelligence/case-studies.md) · [Watchlist](threat-intelligence/watchlist.csv) |
+| Templates | [Finding](templates/finding.md) · [Test matrix](templates/test-matrix.csv) · [Case study](templates/case-study.md) |
+
+## Foundation lessons
+
+1. [ERP and architecture](lessons/01-erp-and-architecture.md)
+2. [ECC and S/4HANA](lessons/02-ecc-s4hana-landscapes.md)
+3. [SAP Basis](lessons/03-basis-system-client-instance.md)
+4. [Networking and trust boundaries](lessons/04-networking-and-trust-boundaries.md)
+5. [Fiori, Gateway and OData](lessons/05-fiori-gateway-odata.md)
+6. [ABAP for security reviewers](lessons/06-abap-for-security.md)
 
 ## Learning pathway
 
-SAP fundamentals → Basis and architecture → ABAP and identity → authorization and configuration → VAPT → HANA and BTP security → threat intelligence → professional capstone.
+```mermaid
+flowchart LR
+ A[ERP and Basis] --> B[Architecture and ABAP]
+ B --> C[Identity and configuration]
+ C --> D[VAPT methodology]
+ D --> E[HANA and BTP]
+ E --> F[Threat research and capstone]
+```
 
-## Project status
+## Project status: v0.2
 
-Version 0.1 is a starter knowledge base: a 36-week syllabus, one fully written beginner lesson, starter exercises, curated links and documentation templates. Remaining lessons are planned, not completed or lab-tested. No SAP binaries, credentials, live target lists or exploit payloads are included. Only assess systems you own or are explicitly authorised to test; follow product terms and cloud-provider approvals.
+Six introductory lessons are published. The 36-week syllabus is a planned curriculum, not a finished course. Later modules, live SAP laboratory validation and external technical review are pending. Checklists are control objectives, not universal vendor requirements. Only test systems you own or are explicitly authorised to assess; follow product terms and provider approval requirements. No SAP binaries, credentials, live targets or weaponized payloads are included.
 
-## Contributing
+## Contribute
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md). The maintainer should select a license for original content before public reuse; third-party content retains its own licenses. Link to sources instead of copying them.
+Read [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md), [research editorial standard](threat-intelligence/research-standard.md) and [changelog](CHANGELOG.md). Use the issue or PR template to propose corrections. A license for original material is still to be selected by the maintainer. Third-party resources retain their own licenses.
 
-Research snapshot: 2026-11-28. Links and product availability may change.
+Research snapshot: 2026-11-28. Verify versions and source availability before applying guidance.
