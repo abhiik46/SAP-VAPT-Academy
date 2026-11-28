@@ -8,12 +8,12 @@ An independent, community-oriented educational project, not affiliated with SAP 
 
 | Level | Material |
 |---|---|
-| Beginner | [Lesson index — 24 lessons](lessons/README.md) · [Glossary](GLOSSARY.md) |
+| Beginner | [Lesson index — 36 lessons](lessons/README.md) · [Glossary](GLOSSARY.md) |
 | Courses and training | [Free-first learning path, Udemy, SANS, OWASP](learning/README.md) · [Official SAP courses](learning/sap-official.md) |
 | Study plan | [36-week roadmap](ROADMAP.md) · [Resource directory](RESOURCES.md) |
 | Career preparation | [30 interview questions](career/interview-questions.md) · [Competency matrix](learning/competency-matrix.md) |
-| Reference | [Transaction codes](reference/transaction-codes.md) · [Tools](reference/tools.md) |
-| Foundation assessment | [Fictional manufacturer capstone](assessments/foundation-capstone.md) · [Security controls capstone](assessments/security-controls-capstone.md) · [Technical capstone](assessments/technical-capstone.md) |
+| Reference | [Transaction codes](reference/transaction-codes.md) · [Tools](reference/tools.md) · [Source review](reference/source-review.md) |
+| Foundation assessment | [Fictional manufacturer capstone](assessments/foundation-capstone.md) · [Security controls capstone](assessments/security-controls-capstone.md) · [Technical capstone](assessments/technical-capstone.md) · [Final enterprise capstone](assessments/final-capstone/README.md) |
 | Practical training | [Laboratory tracks](labs/README.md) · [Runnable authorization lab](labs/01-authorization-model/README.md) |
 | Professional assessment | [Methodology](methodology/assessment.md) · [Component checklists](checklists/README.md) · [Standards crosswalk](methodology/standards-crosswalk.md) · [Engagement workbook](methodology/engagement-workbook.md) · [Incident response](methodology/incident-response.md) |
 | Research | [Threat intelligence](threat-intelligence/README.md) · [Case studies](threat-intelligence/case-studies.md) · [Watchlist](threat-intelligence/watchlist.csv) · [Historical timeline](threat-intelligence/historical-timeline.md) · [Industry research](learning/industry-research.md) · [KEV review helper](tools/README.md) |
@@ -57,6 +57,21 @@ An independent, community-oriented educational project, not affiliated with SAP 
 23. [Cloud Connector security](lessons/23-cloud-connector-security.md)
 24. [CAP security](lessons/24-cap-security.md)
 
+## Threat intelligence, reporting and professional capstone
+
+25. [Threat intelligence](lessons/25-threat-intelligence.md)
+26. [Incident response tabletop](lessons/26-incident-response.md)
+27. [Validation and prioritization](lessons/27-validation-and-prioritization.md)
+28. [Professional reporting](lessons/28-professional-reporting.md)
+29. [Retesting and residual risk](lessons/29-retest-and-residual-risk.md)
+30. [Capstone scope](lessons/30-capstone-scope.md)
+31. [Capstone configuration review](lessons/31-capstone-configuration.md)
+32. [Capstone application review](lessons/32-capstone-application.md)
+33. [Capstone intelligence and patch plan](lessons/33-capstone-intelligence.md)
+34. [Capstone report](lessons/34-capstone-report.md)
+35. [Mock interview](lessons/35-mock-interview.md)
+36. [Portfolio and peer review](lessons/36-portfolio-and-peer-review.md)
+
 ## Learning pathway
 
 ```mermaid
@@ -68,9 +83,9 @@ flowchart LR
  E --> F[Threat research and capstone]
 ```
 
-## Project status: v0.5
+## Project status: v0.6
 
-24 lessons are published, with curated external course pathways, industry studies, a synthetic authorization lab (11 previously tested cases), and a manual KEV catalog helper (5 locally passing synthetic fixture tests). A read-only CI workflow has been added; workflow execution is not yet verified. The 36-week syllabus is a planned curriculum, not a finished course. Weeks 25–36, genuine SAP laboratory validation, automated advisory ingestion and external technical review are pending. Paid courses are linked, not reproduced or independently completed. Checklists are control objectives, not universal vendor requirements. Only test systems you own or are explicitly authorised to assess; follow product terms and provider approval requirements. No SAP binaries, credentials, live targets or weaponized payloads are included.
+36 introductory lessons are published, with curated external course pathways, industry studies, a synthetic authorization lab (11 previously tested cases), and a manual KEV catalog helper (5 locally passing synthetic fixture tests). A read-only CI workflow has been added; workflow execution is not yet verified. All planned topics now have introductory lesson material and a fictional final capstone; these two-hour lessons do not constitute 432 hours of finished instructional content. A weekly read-only KEV artifact workflow is configured, but its execution has not been verified. Monthly SAP Patch Day review remains manual. Genuine SAP laboratory validation, deeper weekly content, full resource-link verification and external technical review remain pending. Paid courses are linked, not reproduced or independently completed. Checklists are control objectives, not universal vendor requirements. Only test systems you own or are explicitly authorised to assess; follow product terms and provider approval requirements. No SAP binaries, credentials, live targets or weaponized payloads are included.
 
 ## Contribute
 
