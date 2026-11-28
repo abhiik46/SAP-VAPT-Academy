@@ -31,4 +31,19 @@ Each lesson takes approximately two hours. Begin in order; supplement with offic
 23. [Cloud Connector security](23-cloud-connector-security.md)
 24. [CAP security](24-cap-security.md)
 
-Complete the [foundation capstone](../assessments/foundation-capstone.md) and review the [glossary](../GLOSSARY.md). After lesson 12, complete the [security controls capstone](../assessments/security-controls-capstone.md). After lesson 24, complete the [technical capstone](../assessments/technical-capstone.md). Later modules are planned.
+## Threat intelligence, reporting and professional capstone
+
+25. [Threat intelligence](25-threat-intelligence.md)
+26. [Incident response tabletop](26-incident-response.md)
+27. [Validation and prioritization](27-validation-and-prioritization.md)
+28. [Professional reporting](28-professional-reporting.md)
+29. [Retesting and residual risk](29-retest-and-residual-risk.md)
+30. [Capstone scope](30-capstone-scope.md)
+31. [Capstone configuration review](31-capstone-configuration.md)
+32. [Capstone application review](32-capstone-application.md)
+33. [Capstone intelligence and patch plan](33-capstone-intelligence.md)
+34. [Capstone report](34-capstone-report.md)
+35. [Mock interview](35-mock-interview.md)
+36. [Portfolio and peer review](36-portfolio-and-peer-review.md)
+
+Complete the [foundation capstone](../assessments/foundation-capstone.md) and review the [glossary](../GLOSSARY.md). After lesson 12, complete the [security controls capstone](../assessments/security-controls-capstone.md). After lesson 24, complete the [technical capstone](../assessments/technical-capstone.md). Complete the [final capstone](../assessments/final-capstone/README.md) across lessons 30–36. All 36 introductory topics are published; additional reading and genuine supervised practice remain necessary.
