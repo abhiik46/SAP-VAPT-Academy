@@ -47,4 +47,4 @@
 - Week 24: demonstrate repeatable local or authorised security tests.
 - Week 36: peer-reviewed capstone and supervised real SAP experience plan.
 
-The syllabus is planned; full lessons beyond lesson 1 are not yet written.
+Lessons 1–6 are published in the [lesson index](lessons/README.md). They are introductory two-hour lessons, not complete weekly modules; use the remaining weekly hours for official readings, exercises and review. Later modules remain planned.
