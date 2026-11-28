@@ -1,0 +1,2 @@
+finding_id,asset,original_evidence,approved_fix,change_reference,retest_method,expected_result,observed_result,regression_result,residual_risk,owner,status
+DEMO-01,QAS,synthetic evidence,Pending,,Approved seeded role tests,Unauthorized action denied and no state change,,,,Unassigned,Not run
