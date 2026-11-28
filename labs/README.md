@@ -12,3 +12,6 @@ Check current official SAP developer trial availability and licensing; never use
 4. Stop the local service. Remove test data. Document the version and configuration in your report.
 
 This exercise is a guide, not a tested deployment. Do not port-forward or expose it to the Internet. For SAP-hosted services consult the current product-specific approval process.
+
+## Runnable local prerequisite lab
+[Lab 01 — Synthetic purchase-order authorization](01-authorization-model/README.md): 11 unit tests passed in Python 3.13.5. No SAP runtime or network access. This is not verification of genuine SAP authorization behavior.
