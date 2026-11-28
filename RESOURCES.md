@@ -41,3 +41,10 @@ Research snapshot: 2026-11-28. Official sources first; availability and access t
 | [ABAP trial historical docs](https://github.com/SAP-docs/abap-platform-trial-image) | Existing licensed access only; historical documentation |
 
 LinkedIn: search SAP Security, SAP Basis Security, OWASP CBAS, Onapsis Research Labs and SecuritySilverbacks. No specific LinkedIn posts were reliably retrieved in the original research. Reddit: use r/SAP and r/abap for learning discussions, not unverified attack claims.
+
+## Structured learning additions (v0.4)
+- [Official SAP course pathway](learning/sap-official.md)
+- [Udemy candidate courses](learning/udemy.md)
+- [SANS, OWASP and specialist training](learning/security-training.md)
+- [Industry reports and community research](learning/industry-research.md)
+- [Standards crosswalk](methodology/standards-crosswalk.md)
