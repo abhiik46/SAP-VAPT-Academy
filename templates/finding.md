@@ -1,0 +1,12 @@
+# Finding: [title]
+- ID / date / reviewer:
+- Scope and affected component / version:
+- Status: hypothesis / confirmed / fixed / accepted risk
+- Evidence and test account (redacted):
+- Expected vs observed behaviour:
+- Business impact / exposure:
+- CVE / SAP note / CVSS (if applicable):
+- Exploitation evidence and source (or unknown):
+- Recommended fix / compensating control:
+- Owner / target date:
+- Retest criteria and result:
