@@ -1,0 +1,32 @@
+name: Education lab tests
+
+on:
+  push:
+    paths:
+      - 'labs/01-authorization-model/**'
+      - 'tools/**'
+      - '.github/workflows/education-tests.yml'
+  pull_request:
+    paths:
+      - 'labs/01-authorization-model/**'
+      - 'tools/**'
+      - '.github/workflows/education-tests.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  unit-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Synthetic authorization tests
+        run: python labs/01-authorization-model/role_lab.py
+      - name: KEV parser tests
+        working-directory: tools
+        run: python -m unittest -v
