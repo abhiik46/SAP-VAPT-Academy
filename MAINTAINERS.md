@@ -1,0 +1,14 @@
+# Maintenance guide
+
+## Publishing cadence (manual)
+- Weekly: review broken links, incoming issues and exploitation reports.
+- Monthly: review SAP Security Patch Day and update the watchlist with primary references.
+- Quarterly: review lesson accuracy, release-specific documentation and laboratory access terms.
+- Before any new version: check navigation, evidence labels, licensing, source confidence, and changes to lab status.
+
+## Recommended repository settings
+Description: Free SAP security and VAPT learning roadmap, labs, checklists and threat intelligence.
+Topics: sap, sap-security, sap-vapt, penetration-testing, cybersecurity, abap, sap-hana, sap-fiori, sap-btp, vulnerability-assessment, threat-intelligence, ethical-hacking, owasp, security-research, vulnerability-management.
+Enable Discussions in repository Settings > General > Features if desired. Set up a private vulnerability reporting route; do not ask contributors to post sensitive findings in public issues. Protect main and require review when maintainers are available. Do not enable required checks before they exist.
+
+These settings are proposed, not verified as enabled. No automatic update job has been configured.
