@@ -15,3 +15,9 @@ This exercise is a guide, not a tested deployment. Do not port-forward or expose
 
 ## Runnable local prerequisite lab
 [Lab 01 — Synthetic purchase-order authorization](01-authorization-model/README.md): 11 unit tests passed in Python 3.13.5. No SAP runtime or network access. This is not verification of genuine SAP authorization behavior.
+
+## Expanded lab collection
+- [Genuine SAP access and installation paths](sap-environments.md): BTP ABAP, Learning Hub and licensed isolated systems. New ABAP Cloud Developer Trial downloads ended November 17, 2026; do not use unofficial images.
+- [Lab 02 — actual SAP CAP framework project scaffold](02-cap-authorization/README.md): local mock users and seeded read-only OData tests. Runtime not tested; expected results only.
+- [Genuine SAP sandbox workbook](sandbox-workbook.md): ten authorized exercises requiring an appropriate licensed environment and instructor. Runtime validation pending.
+- [Lab execution record](../templates/lab-record.md): required to distinguish synthetic exercises from genuine SAP execution.
