@@ -47,7 +47,10 @@
 - Week 24: demonstrate repeatable local or authorised security tests.
 - Week 36: peer-reviewed capstone and supervised real SAP experience plan.
 
-Lessons 1–12 are published in the [lesson index](lessons/README.md). They are introductory two-hour lessons, not complete weekly modules; use the remaining weekly hours for official readings, exercises and review. Later modules remain planned.
+Lessons 1–24 are published in the [lesson index](lessons/README.md). They are introductory two-hour lessons, not complete weekly modules; use the remaining weekly hours for official readings, exercises and review. Later modules remain planned.
 
 ## External study and practical evidence
 Use [course pathways](learning/README.md) to allocate weekly reading and practical time. [Lab 01](labs/01-authorization-model/README.md) gives a local authorization regression exercise; [competency matrix](learning/competency-matrix.md) distinguishes synthetic and genuine SAP experience.
+
+## Technical practice and careers
+Complete the [technical capstone](assessments/technical-capstone.md), review [interview questions](career/interview-questions.md), and use the [KEV review helper](tools/README.md). Weeks 25–36 remain planned.
