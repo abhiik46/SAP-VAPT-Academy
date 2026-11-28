@@ -8,15 +8,16 @@ An independent, community-oriented educational project, not affiliated with SAP 
 
 | Level | Material |
 |---|---|
-| Beginner | [Lesson index — twelve introductory lessons](lessons/README.md) · [Glossary](GLOSSARY.md) |
+| Beginner | [Lesson index — 24 lessons](lessons/README.md) · [Glossary](GLOSSARY.md) |
 | Courses and training | [Free-first learning path, Udemy, SANS, OWASP](learning/README.md) · [Official SAP courses](learning/sap-official.md) |
 | Study plan | [36-week roadmap](ROADMAP.md) · [Resource directory](RESOURCES.md) |
+| Career preparation | [30 interview questions](career/interview-questions.md) · [Competency matrix](learning/competency-matrix.md) |
 | Reference | [Transaction codes](reference/transaction-codes.md) · [Tools](reference/tools.md) |
-| Foundation assessment | [Fictional manufacturer capstone](assessments/foundation-capstone.md) · [Security controls capstone](assessments/security-controls-capstone.md) |
+| Foundation assessment | [Fictional manufacturer capstone](assessments/foundation-capstone.md) · [Security controls capstone](assessments/security-controls-capstone.md) · [Technical capstone](assessments/technical-capstone.md) |
 | Practical training | [Laboratory tracks](labs/README.md) · [Runnable authorization lab](labs/01-authorization-model/README.md) |
-| Professional assessment | [Methodology](methodology/assessment.md) · [Component checklists](checklists/README.md) · [Standards crosswalk](methodology/standards-crosswalk.md) · [Engagement workbook](methodology/engagement-workbook.md) |
-| Research | [Threat intelligence](threat-intelligence/README.md) · [Case studies](threat-intelligence/case-studies.md) · [Watchlist](threat-intelligence/watchlist.csv) · [Historical timeline](threat-intelligence/historical-timeline.md) · [Industry research](learning/industry-research.md) |
-| Templates | [Finding](templates/finding.md) · [Test matrix](templates/test-matrix.csv) · [Case study](templates/case-study.md) · [Patch worksheet](templates/patch-assessment.csv) |
+| Professional assessment | [Methodology](methodology/assessment.md) · [Component checklists](checklists/README.md) · [Standards crosswalk](methodology/standards-crosswalk.md) · [Engagement workbook](methodology/engagement-workbook.md) · [Incident response](methodology/incident-response.md) |
+| Research | [Threat intelligence](threat-intelligence/README.md) · [Case studies](threat-intelligence/case-studies.md) · [Watchlist](threat-intelligence/watchlist.csv) · [Historical timeline](threat-intelligence/historical-timeline.md) · [Industry research](learning/industry-research.md) · [KEV review helper](tools/README.md) |
+| Templates | [Finding](templates/finding.md) · [Test matrix](templates/test-matrix.csv) · [Case study](templates/case-study.md) · [Patch worksheet](templates/patch-assessment.csv) · [Asset inventory](templates/asset-inventory.csv) · [Retest register](templates/remediation-and-retest.csv) |
 
 ## Which learning track should I follow?
 
@@ -41,6 +42,21 @@ An independent, community-oriented educational project, not affiliated with SAP 
 11. [RFC and Gateway security](lessons/11-rfc-and-gateway-security.md)
 12. [SAP vulnerability management](lessons/12-sap-vulnerability-management.md)
 
+## Technical assessment and advanced component lessons
+
+13. [Engagement scope](lessons/13-engagement-scope.md)
+14. [Asset and service inventory](lessons/14-asset-and-service-inventory.md)
+15. [Configuration assessment](lessons/15-configuration-assessment.md)
+16. [Web authentication and sessions](lessons/16-web-auth-session-security.md)
+17. [OData and API security](lessons/17-odata-api-security.md)
+18. [ABAP secure code review](lessons/18-abap-secure-code-review.md)
+19. [HANA database security](lessons/19-hana-security.md)
+20. [NetWeaver AS Java](lessons/20-netweaver-java.md)
+21. [SAP edge and central services](lessons/21-sap-edge-and-central-services.md)
+22. [BTP identity and governance](lessons/22-btp-identity-and-governance.md)
+23. [Cloud Connector security](lessons/23-cloud-connector-security.md)
+24. [CAP security](lessons/24-cap-security.md)
+
 ## Learning pathway
 
 ```mermaid
@@ -52,9 +68,9 @@ flowchart LR
  E --> F[Threat research and capstone]
 ```
 
-## Project status: v0.4
+## Project status: v0.5
 
-Twelve introductory lessons are published, with curated external course pathways, industry studies and a locally tested synthetic authorization lab (11 tests). The 36-week syllabus is a planned curriculum, not a finished course. Later modules, genuine SAP laboratory validation and external technical review are pending. Paid courses are linked, not reproduced or independently completed. Checklists are control objectives, not universal vendor requirements. Only test systems you own or are explicitly authorised to assess; follow product terms and provider approval requirements. No SAP binaries, credentials, live targets or weaponized payloads are included.
+24 lessons are published, with curated external course pathways, industry studies, a synthetic authorization lab (11 previously tested cases), and a manual KEV catalog helper (5 locally passing synthetic fixture tests). A read-only CI workflow has been added; workflow execution is not yet verified. The 36-week syllabus is a planned curriculum, not a finished course. Weeks 25–36, genuine SAP laboratory validation, automated advisory ingestion and external technical review are pending. Paid courses are linked, not reproduced or independently completed. Checklists are control objectives, not universal vendor requirements. Only test systems you own or are explicitly authorised to assess; follow product terms and provider approval requirements. No SAP binaries, credentials, live targets or weaponized payloads are included.
 
 ## Contribute
 
