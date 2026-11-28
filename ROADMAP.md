@@ -54,3 +54,6 @@ Use [course pathways](learning/README.md) to allocate weekly reading and practic
 
 ## Technical practice and careers
 Complete the [technical capstone](assessments/technical-capstone.md), review [interview questions](career/interview-questions.md), and use the [KEV review helper](tools/README.md). Complete the [final capstone](assessments/final-capstone/README.md) and model report after the technical capstone.
+
+## Advanced technical and laboratory paths
+Use the [vulnerability encyclopedia](vulnerabilities/README.md), [advanced references](reference/README.md), [genuine SAP environment guide](labs/sap-environments.md) and [sandbox workbook](labs/sandbox-workbook.md) throughout weeks 13–36. Stable v1.0 requires [independent review](REVIEW.md).
