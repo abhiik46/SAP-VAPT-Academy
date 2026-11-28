@@ -1,0 +1,2 @@
+asset_id,environment,product,sid,instance,client,component,release,owner,interface,exposure,evidence,verification_status
+DEMO-01,QAS,Unknown,Q01,Unknown,Unknown,ABAP,Unknown,Unassigned,Unknown,Unknown,Not collected,Unknown
