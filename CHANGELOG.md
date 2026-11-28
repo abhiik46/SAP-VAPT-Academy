@@ -1,5 +1,15 @@
 # Changelog
 
+## v0.9 release candidate — 2026-11-28
+- Advanced reference library: architecture diagrams, hardening parameters, authorization objects, ABAP review and HANA/BTP/connectivity security.
+- Independent technical review process, contributor review form, Pages source and setup instructions. Stable v1.0 is gated on genuine SAP laboratory validation and independent review.
+
+## v0.8 — 2026-11-28
+- Published legitimate SAP access pathways, ten genuine sandbox exercise specifications, evidence template and local SAP CAP scaffold. Actual SAP runtime execution remains pending.
+
+## v0.7 — 2026-11-28
+- Published 12 CVE articles and three recurring weakness guides; added encyclopedia index. Corrected KEV dates for RECON-era ICMAD and 2025 Visual Composer case references based on NVD.
+
 ## v0.6 — 2026-11-28
 - Published lessons 25–36; all planned introductory lesson topics now have content.
 - Added a fictional final capstone, synthetic evidence pack, model report and source review checklist.
