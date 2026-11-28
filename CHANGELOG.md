@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.6 — 2026-11-28
+- Published lessons 25–36; all planned introductory lesson topics now have content.
+- Added a fictional final capstone, synthetic evidence pack, model report and source review checklist.
+- Added weekly read-only CISA KEV review workflow with downloadable artifacts; execution not verified.
+- Updated navigation; genuine SAP lab practice, deeper weekly material, full link audit and external review remain pending.
+
 ## v0.5 — 2026-11-28
 - Added lessons 13–24, covering scoping, asset inventory, configuration review, web/API security, ABAP code review, HANA, AS Java, SAP edge, BTP, Cloud Connector and CAP.
 - Added technical capstone, incident-response guide, 30 interview questions and asset/retest templates.
