@@ -1,0 +1,27 @@
+name: Lesson improvement
+description: Suggest a lesson or correct technical material
+title: "[Lesson] "
+body:
+  - type: textarea
+    id: topic
+    attributes:
+      label: Topic and learning objectives
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Official references and supported versions
+    validations:
+      required: true
+  - type: textarea
+    id: exercise
+    attributes:
+      label: Suggested authorised exercise and expected outcome
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Submission checks
+      options:
+        - label: Contains no secrets, real customer data or unauthorised targets.
+          required: true
