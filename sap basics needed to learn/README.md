@@ -19,3 +19,15 @@ Study 2 hours/day, six days/week (168 planned hours). Daily: 45 minutes official
 Start with SAPTEC-equivalent ABAP Platform Fundamentals before the intermediate system security course. Use the SAP Help Portal version selector to match the actual installed edition and release. See [access and study rules](09-practice-access.md). Do not begin penetration testing until the foundations are understood.
 
 Research checked 2026-12-03 against SAP Learning and SAP Help Portal. Only official SAP references are used. No changes to existing VAPT content are intended.
+
+## Start here — expanded learning edition (2026-12-11)
+Read the original modules in sequence, alongside the following new workbooks. Do not treat the 84 study sessions as mandatory completion dates if the official units take longer.
+
+- [84-session study calendar](10-study-calendar.md) — specific learning outcomes and daily evidence.
+- [SAP GUI and technical operations workbook](11-gui-basis-workbook.md) — navigation, architecture, logs, transports, protocols.
+- [Authorization fundamentals workbook](12-authorization-workbook.md) — role construction, user types, troubleshooting and business permissions.
+- [Official hands-on practice guide](13-official-labs.md) — SAP BTP trial, ADT, RAP and classic system access alternatives.
+- [Knowledge checks and answer key](14-knowledge-checks.md) — stage gates with model answers.
+- [Official source index](15-official-source-index.md) — specifically reviewed source anchors and coverage boundaries.
+
+All workbooks contain original explanations. Selected official sources reviewed 2026-12-11; legacy references in the original ten files have not all been individually rechecked. No SAP runtime was executed during this update.
